@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Playable Guessing Game</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .game-box {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+    h1 {
+      color: #ff4b5c;
+    }
+    input {
+      padding: 8px;
+      font-size: 16px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      width: 100px;
+      text-align: center;
+    }
+    button {
+      margin-left: 10px;
+      padding: 8px 15px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #ff4b5c;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #e63e50;
+    }
+    .log {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .low { color: #73adeb; }
+    .high { color: #ff83f5; }
+    .correct { color: #9edbad; }
+  </style>
+</head>
+<body>
+  <div class="game-box">
+    <h1>🎮 Guessing Game</h1>
+    <p>Guess a number between 1 and 100</p>
+    <input type="number" id="guessInput" min="1" max="100">
+    <button onclick="makeGuess()">Guess</button>
+    <div id="output"></div>
+  </div>
+
+  <script src="guess.js"></script>
+</body>
+</html>
